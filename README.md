@@ -1,4 +1,4 @@
-# 👑 Elispher | Data Analyst
+#  Elispher | Data Analyst
 
 **AI-Augmented Data Analyst** specializing in Aviation & Medical Analytics
 
